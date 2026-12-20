@@ -1,5 +1,7 @@
 # ParityDesk — Clone Hackathon Prep Lab
 
+**Live demo:** https://paritydesk-clone-lab.vercel.app
+
 **Honest scope:** ParityDesk is a Round-1 qualifier prep tool built 20 Dec 2026, **BEFORE** the Clone Hackathon sealed target exists. It is **NOT** a clone of any product and must never be presented as the Round 2 entry. Round 2 code must be written fresh in the 3–6 Jan window against the unsealed target.
 
 ## What it does
